@@ -6,9 +6,9 @@ I currently serve as scientific director of the [TSE Human Capital Center](https
 ## Recent highlights
 - Job Market 26-27: Letter writer for [Guillem Foucault](https://gfill.github.io/) (Labor-Public), [David Morales](https://davidsmorales.github.io/) (Dev-Labor), and [Valentina Reig](https://valentinareig.github.io/) (IO-Health).
 
-- November 2026: Call for papers of [2nd TSE Human Capital Conference](https://www.tse-fr.eu/2nd-human-capital-conference).
+- December 2026: Revised (submitted) draft of [Signal Extraction in Centralized Assignment: Evidence from Teacher Recruiting](/BELNN2_Dec2026.pdf).
 
-- November 2026: New draft of [Signal Extraction in Centralized Assignment: Evidence from Teacher Recruiting](/BELNN2_Nov2026.pdf).
+- November 2026: Call for papers of [2nd TSE Human Capital Conference](https://www.tse-fr.eu/2nd-human-capital-conference).
 
 - August 2026: Final (accepted!) draft of [Teacher Compensation and Structural Inequality](/BELNN_Aug2026.pdf).
 
